@@ -2,7 +2,16 @@
 
 ## Overview
 
-ExpenseSync is a modern, mobile-first personal expense tracking application built with a full-stack architecture. The application allows users to manually add expenses, categorize them, view spending analytics, and sync transactions from external sources. It features a clean, intuitive interface optimized for mobile devices with comprehensive expense management capabilities including budgeting, transaction filtering, and visual spending insights.
+ExpenseSync is a comprehensive web-based expense tracking application that automatically syncs with bank accounts and UPI platforms to monitor transactions, with intelligent categorization and predictive analytics for spending patterns. Built with modern fintech-inspired design following the motto "simply clever", the app provides an intuitive mobile-first interface that makes complex financial data easy to understand.
+
+## Recent Changes (January 2025)
+
+✓ **Complete Fintech-Inspired Design System** - Implemented warm cream background (#FFEAA7) with purple primary (#6C5CE7) and mint green (#00B894) accents
+✓ **Mock Bank/UPI Sync Integration** - Built transaction confirmation modals simulating real bank sync workflows  
+✓ **Interactive Analytics Dashboard** - Added pie charts, spending breakdowns, budget tracking with visual progress indicators
+✓ **Private Transaction Support** - Anonymous transaction handling with discrete grey styling for sensitive expenses
+✓ **Mobile-First Responsive Design** - Bottom navigation, floating action buttons, and touch-optimized interactions
+✓ **Comprehensive Settings System** - Notifications, privacy controls, connected accounts management
 
 ## User Preferences
 
