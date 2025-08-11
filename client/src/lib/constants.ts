@@ -1,21 +1,21 @@
 export const DEFAULT_CATEGORIES = [
-  { name: "Food & Dining", color: "#6C5CE7", icon: "fas fa-utensils" },
-  { name: "Transportation", color: "#00B894", icon: "fas fa-bus" },
-  { name: "Entertainment", color: "#E17055", icon: "fas fa-gamepad" },
-  { name: "Shopping", color: "#FDCB6E", icon: "fas fa-shopping-bag" },
-  { name: "Bills & Utilities", color: "#A29BFE", icon: "fas fa-receipt" },
-  { name: "Healthcare", color: "#FD79A8", icon: "fas fa-medkit" },
-  { name: "Private", color: "#95A5A6", icon: "fas fa-lock" },
+  { name: "Food & Dining", color: "hsl(210, 40%, 50%)", icon: "fas fa-utensils" },
+  { name: "Transportation", color: "hsl(145, 20%, 55%)", icon: "fas fa-bus" },
+  { name: "Entertainment", color: "hsl(25, 30%, 65%)", icon: "fas fa-gamepad" },
+  { name: "Shopping", color: "hsl(200, 25%, 60%)", icon: "fas fa-shopping-bag" },
+  { name: "Bills & Utilities", color: "hsl(280, 15%, 65%)", icon: "fas fa-receipt" },
+  { name: "Healthcare", color: "hsl(350, 50%, 60%)", icon: "fas fa-medkit" },
+  { name: "Private", color: "hsl(215, 15%, 70%)", icon: "fas fa-lock" },
 ];
 
 export const CHART_COLORS = [
-  "#6C5CE7", // Primary purple
-  "#00B894", // Secondary mint green  
-  "#E17055", // Alert coral
-  "#FDCB6E", // Yellow
-  "#A29BFE", // Light purple
-  "#FD79A8", // Pink
-  "#95A5A6", // Anonymous grey
+  "hsl(210, 40%, 50%)", // Calming blue - reduces heart rate and blood pressure
+  "hsl(145, 20%, 55%)", // Sage green - nature-inspired, restorative  
+  "hsl(25, 30%, 65%)",  // Warm earth tone - grounding and stable
+  "hsl(200, 25%, 60%)", // Soft teal - calming and professional
+  "hsl(280, 15%, 65%)", // Muted lavender - gentle and soothing
+  "hsl(350, 50%, 60%)", // Soft coral - less aggressive than red
+  "hsl(215, 15%, 70%)", // Neutral gray - reduces cognitive load
 ];
 
 export const DATE_RANGES = {

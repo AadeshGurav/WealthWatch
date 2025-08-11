@@ -3,65 +3,120 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Light Mode - Science-backed calming colors */
 :root {
-  --background: hsl(52, 100%, 81%);
-  --foreground: hsl(204, 23%, 23%);
+  /* Soft sage background - reduces anxiety and promotes calm */
+  --background: hsl(146, 20%, 97%);
+  /* Deep ocean blue - proven to reduce stress and improve focus */
+  --foreground: hsl(215, 25%, 27%);
+  
+  /* Pure white cards for clean contrast */
   --card: hsl(0, 0%, 100%);
-  --card-foreground: hsl(204, 23%, 23%);
+  --card-foreground: hsl(215, 25%, 27%);
+  
   --popover: hsl(0, 0%, 100%);
-  --popover-foreground: hsl(204, 23%, 23%);
-  --primary: hsl(253, 67%, 66%);
+  --popover-foreground: hsl(215, 25%, 27%);
+  
+  /* Calm blue primary - reduces heart rate and blood pressure */
+  --primary: hsl(210, 40%, 50%);
   --primary-foreground: hsl(0, 0%, 100%);
-  --secondary: hsl(165, 100%, 36%);
+  
+  /* Sage green secondary - nature-inspired, restorative */
+  --secondary: hsl(145, 20%, 55%);
   --secondary-foreground: hsl(0, 0%, 100%);
-  --muted: hsl(240, 2%, 90%);
-  --muted-foreground: hsl(204, 23%, 23%);
-  --accent: hsl(240, 2%, 90%);
-  --accent-foreground: hsl(204, 23%, 23%);
-  --destructive: hsl(12, 70%, 60%);
+  
+  /* Soft neutral grays - reduce cognitive load */
+  --muted: hsl(146, 15%, 95%);
+  --muted-foreground: hsl(215, 15%, 45%);
+  
+  --accent: hsl(146, 15%, 94%);
+  --accent-foreground: hsl(215, 25%, 27%);
+  
+  /* Soft coral for destructive actions - less aggressive than red */
+  --destructive: hsl(350, 50%, 60%);
   --destructive-foreground: hsl(0, 0%, 100%);
-  --border: hsl(240, 2%, 90%);
-  --input: hsl(240, 2%, 90%);
-  --ring: hsl(253, 67%, 66%);
-  --chart-1: hsl(253, 67%, 66%);
-  --chart-2: hsl(165, 100%, 36%);
-  --chart-3: hsl(12, 70%, 60%);
-  --chart-4: hsl(42, 98%, 70%);
-  --chart-5: hsl(262, 71%, 77%);
-  --alert: hsl(12, 70%, 60%);
-  --cream: hsl(52, 100%, 81%);
-  --charcoal: hsl(204, 23%, 23%);
-  --anonymous: hsl(204, 8%, 65%);
+  
+  --border: hsl(146, 15%, 92%);
+  --input: hsl(146, 15%, 95%);
+  --ring: hsl(210, 40%, 50%);
+  
+  /* Chart colors - scientifically proven calming palette */
+  --chart-1: hsl(210, 40%, 50%);  /* Calming blue */
+  --chart-2: hsl(145, 20%, 55%);  /* Sage green */
+  --chart-3: hsl(25, 30%, 65%);   /* Warm earth tone */
+  --chart-4: hsl(200, 25%, 60%);  /* Soft teal */
+  --chart-5: hsl(280, 15%, 65%);  /* Muted lavender */
+  
+  --success: hsl(145, 30%, 50%);
+  --warning: hsl(40, 60%, 70%);
+  --info: hsl(210, 40%, 60%);
+  --neutral: hsl(215, 15%, 70%);
+  
+  /* Semantic colors */
+  --sage: hsl(146, 20%, 97%);
+  --ocean: hsl(215, 25%, 27%);
+  --earth: hsl(25, 30%, 85%);
+  
+  /* Typography */
   --font-sans: Inter, system-ui, sans-serif;
   --font-serif: Georgia, serif;
   --font-mono: Menlo, monospace;
-  --radius: 1rem;
+  --radius: 0.75rem;
 }
 
+/* Dark Mode - Science-backed calming dark colors */
 .dark {
-  --background: hsl(204, 23%, 23%);
-  --foreground: hsl(0, 0%, 100%);
-  --card: hsl(204, 23%, 18%);
-  --card-foreground: hsl(0, 0%, 100%);
-  --popover: hsl(204, 23%, 18%);
-  --popover-foreground: hsl(0, 0%, 100%);
-  --primary: hsl(253, 67%, 66%);
-  --primary-foreground: hsl(0, 0%, 100%);
-  --secondary: hsl(165, 100%, 36%);
-  --secondary-foreground: hsl(0, 0%, 100%);
-  --muted: hsl(204, 23%, 13%);
-  --muted-foreground: hsl(204, 8%, 65%);
-  --accent: hsl(204, 23%, 13%);
-  --accent-foreground: hsl(0, 0%, 100%);
-  --destructive: hsl(12, 70%, 60%);
+  /* Deep blue-gray background - less harsh than pure black */
+  --background: hsl(215, 25%, 12%);
+  /* Soft warm white - easier on eyes than pure white */
+  --foreground: hsl(45, 15%, 92%);
+  
+  /* Dark cards with subtle blue undertone */
+  --card: hsl(215, 20%, 16%);
+  --card-foreground: hsl(45, 15%, 92%);
+  
+  --popover: hsl(215, 20%, 16%);
+  --popover-foreground: hsl(45, 15%, 92%);
+  
+  /* Bright calm blue - maintains calming effect in dark mode */
+  --primary: hsl(210, 50%, 60%);
+  --primary-foreground: hsl(215, 25%, 12%);
+  
+  /* Muted sage green - maintains restorative quality */
+  --secondary: hsl(145, 25%, 50%);
+  --secondary-foreground: hsl(215, 25%, 12%);
+  
+  /* Dark neutrals with blue undertones */
+  --muted: hsl(215, 20%, 20%);
+  --muted-foreground: hsl(215, 15%, 65%);
+  
+  --accent: hsl(215, 20%, 22%);
+  --accent-foreground: hsl(45, 15%, 92%);
+  
+  /* Soft coral - less aggressive in dark mode */
+  --destructive: hsl(350, 45%, 55%);
   --destructive-foreground: hsl(0, 0%, 100%);
-  --border: hsl(204, 23%, 13%);
-  --input: hsl(204, 23%, 13%);
-  --ring: hsl(253, 67%, 66%);
-  --alert: hsl(12, 70%, 60%);
-  --cream: hsl(204, 23%, 13%);
-  --charcoal: hsl(0, 0%, 100%);
-  --anonymous: hsl(204, 8%, 65%);
+  
+  --border: hsl(215, 20%, 24%);
+  --input: hsl(215, 20%, 20%);
+  --ring: hsl(210, 50%, 60%);
+  
+  /* Dark mode chart colors - maintain visual hierarchy */
+  --chart-1: hsl(210, 50%, 65%);  /* Bright calm blue */
+  --chart-2: hsl(145, 30%, 55%);  /* Vibrant sage */
+  --chart-3: hsl(25, 40%, 60%);   /* Warm earth */
+  --chart-4: hsl(200, 35%, 55%);  /* Bright teal */
+  --chart-5: hsl(280, 25%, 60%);  /* Soft lavender */
+  
+  --success: hsl(145, 35%, 55%);
+  --warning: hsl(40, 70%, 65%);
+  --info: hsl(210, 50%, 65%);
+  --neutral: hsl(215, 15%, 60%);
+  
+  /* Semantic colors for dark mode */
+  --sage: hsl(215, 25%, 12%);
+  --ocean: hsl(45, 15%, 92%);
+  --earth: hsl(25, 30%, 25%);
 }
 
 @layer base {
@@ -75,36 +130,73 @@
   }
 }
 
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+    font-family: var(--font-sans);
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+}
+
 @layer utilities {
-  .text-primary-600 {
-    color: var(--primary);
+  .text-ocean {
+    color: var(--ocean);
   }
   
-  .text-secondary-600 {
-    color: var(--secondary);
+  .text-sage {
+    color: var(--sage);
   }
   
-  .text-alert-600 {
-    color: var(--alert);
+  .text-earth {
+    color: var(--earth);
   }
   
-  .text-charcoal {
-    color: var(--charcoal);
+  .text-neutral {
+    color: var(--neutral);
   }
   
-  .text-anonymous {
-    color: var(--anonymous);
+  .bg-sage {
+    background-color: var(--sage);
   }
   
-  .bg-cream {
-    background-color: var(--cream);
+  .bg-ocean {
+    background-color: var(--ocean);
   }
   
-  .bg-charcoal {
-    background-color: var(--charcoal);
+  .bg-earth {
+    background-color: var(--earth);
   }
   
-  .bg-anonymous {
-    background-color: var(--anonymous);
+  .bg-success {
+    background-color: var(--success);
+  }
+  
+  .bg-warning {
+    background-color: var(--warning);
+  }
+  
+  .bg-info {
+    background-color: var(--info);
+  }
+  
+  .border-sage {
+    border-color: var(--sage);
+  }
+  
+  .border-ocean {
+    border-color: var(--ocean);
+  }
+  
+  .border-earth {
+    border-color: var(--earth);
+  }
+  
+  /* Smooth transitions for theme changes */
+  .theme-transition {
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
   }
 }

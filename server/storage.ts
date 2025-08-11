@@ -42,13 +42,13 @@ export class MemStorage implements IStorage {
 
   private initializeDefaultCategories() {
     const defaultCategories: Omit<Category, 'id'>[] = [
-      { name: "Food & Dining", color: "#6C5CE7", icon: "fas fa-utensils", isCustom: false },
-      { name: "Transportation", color: "#00B894", icon: "fas fa-bus", isCustom: false },
-      { name: "Entertainment", color: "#E17055", icon: "fas fa-gamepad", isCustom: false },
-      { name: "Shopping", color: "#FDCB6E", icon: "fas fa-shopping-bag", isCustom: false },
-      { name: "Bills & Utilities", color: "#A29BFE", icon: "fas fa-receipt", isCustom: false },
-      { name: "Healthcare", color: "#FD79A8", icon: "fas fa-medkit", isCustom: false },
-      { name: "Private", color: "#95A5A6", icon: "fas fa-lock", isCustom: false },
+      { name: "Food & Dining", color: "hsl(210, 40%, 50%)", icon: "fas fa-utensils", isCustom: false },
+      { name: "Transportation", color: "hsl(145, 20%, 55%)", icon: "fas fa-bus", isCustom: false },
+      { name: "Entertainment", color: "hsl(25, 30%, 65%)", icon: "fas fa-gamepad", isCustom: false },
+      { name: "Shopping", color: "hsl(200, 25%, 60%)", icon: "fas fa-shopping-bag", isCustom: false },
+      { name: "Bills & Utilities", color: "hsl(280, 15%, 65%)", icon: "fas fa-receipt", isCustom: false },
+      { name: "Healthcare", color: "hsl(350, 50%, 60%)", icon: "fas fa-medkit", isCustom: false },
+      { name: "Private", color: "hsl(215, 15%, 70%)", icon: "fas fa-lock", isCustom: false },
     ];
 
     defaultCategories.forEach((category) => {

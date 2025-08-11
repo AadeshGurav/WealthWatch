@@ -25,32 +25,32 @@ export default function BalanceCard() {
 
   return (
     <div className="p-4">
-      <Card className="rounded-2xl shadow-sm border border-gray-100">
+      <Card className="rounded-2xl shadow-sm border border-border theme-transition">
         <CardContent className="p-6">
           <div className="flex items-center justify-between mb-4">
-            <h2 className="text-sm font-medium text-gray-500">Total Balance</h2>
+            <h2 className="text-sm font-medium text-muted-foreground">Total Balance</h2>
             <button className="text-xs text-primary font-medium">View Details</button>
           </div>
           
           <div className="mb-4">
-            <span className="text-3xl font-bold text-charcoal">₹{totalBalance.toLocaleString()}</span>
+            <span className="text-3xl font-bold text-foreground">₹{totalBalance.toLocaleString()}</span>
             <div className="flex items-center mt-1">
-              <TrendingUp className="w-4 h-4 text-secondary mr-1" />
-              <span className="text-sm text-secondary font-medium">
+              <TrendingUp className="w-4 h-4 text-success mr-1" />
+              <span className="text-sm text-success font-medium">
                 +{changePercentage}% from last month
               </span>
             </div>
           </div>
           
           {/* Spending Summary */}
-          <div className="grid grid-cols-2 gap-4 pt-4 border-t border-gray-100">
+          <div className="grid grid-cols-2 gap-4 pt-4 border-t border-border">
             <div>
-              <p className="text-xs text-gray-500 mb-1">This Month</p>
-              <p className="text-lg font-semibold text-charcoal">₹{totalSpent.toLocaleString()}</p>
+              <p className="text-xs text-muted-foreground mb-1">This Month</p>
+              <p className="text-lg font-semibold text-foreground">₹{totalSpent.toLocaleString()}</p>
             </div>
             <div>
-              <p className="text-xs text-gray-500 mb-1">Budget Left</p>
-              <p className="text-lg font-semibold text-secondary">₹{budgetLeft.toLocaleString()}</p>
+              <p className="text-xs text-muted-foreground mb-1">Budget Left</p>
+              <p className="text-lg font-semibold text-success">₹{budgetLeft.toLocaleString()}</p>
             </div>
           </div>
         </CardContent>
