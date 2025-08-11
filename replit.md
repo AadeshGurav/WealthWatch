@@ -6,11 +6,12 @@ ExpenseSync is a comprehensive web-based expense tracking application that autom
 
 ## Recent Changes (January 2025)
 
-✓ **Complete Fintech-Inspired Design System** - Implemented warm cream background (#FFEAA7) with purple primary (#6C5CE7) and mint green (#00B894) accents
-✓ **Mock Bank/UPI Sync Integration** - Built transaction confirmation modals simulating real bank sync workflows  
-✓ **Interactive Analytics Dashboard** - Added pie charts, spending breakdowns, budget tracking with visual progress indicators
-✓ **Private Transaction Support** - Anonymous transaction handling with discrete grey styling for sensitive expenses
+✓ **Science-Backed Calming Color Palette** - Implemented psychologically-proven colors with soft sage (#F6F9F8) background, ocean blue (#507EA4) primary, and earth tones for reduced anxiety and improved focus
+✓ **Complete Light/Dark Mode System** - Added theme context provider, toggle component, and seamless theme transitions based on user preference
 ✓ **Mobile-First Responsive Design** - Bottom navigation, floating action buttons, and touch-optimized interactions
+✓ **Interactive Analytics Dashboard** - Added pie charts, spending breakdowns, budget tracking with visual progress indicators
+✓ **Mock Bank/UPI Sync Integration** - Built transaction confirmation modals simulating real bank sync workflows
+✓ **Private Transaction Support** - Anonymous transaction handling with discrete styling for sensitive expenses
 ✓ **Comprehensive Settings System** - Notifications, privacy controls, connected accounts management
 
 ## User Preferences
