@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(52, 100%, 81%);
+  --foreground: hsl(204, 23%, 23%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(204, 23%, 23%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(204, 23%, 23%);
+  --primary: hsl(253, 67%, 66%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(165, 100%, 36%);
+  --secondary-foreground: hsl(0, 0%, 100%);
+  --muted: hsl(240, 2%, 90%);
+  --muted-foreground: hsl(204, 23%, 23%);
+  --accent: hsl(240, 2%, 90%);
+  --accent-foreground: hsl(204, 23%, 23%);
+  --destructive: hsl(12, 70%, 60%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(240, 2%, 90%);
+  --input: hsl(240, 2%, 90%);
+  --ring: hsl(253, 67%, 66%);
+  --chart-1: hsl(253, 67%, 66%);
+  --chart-2: hsl(165, 100%, 36%);
+  --chart-3: hsl(12, 70%, 60%);
+  --chart-4: hsl(42, 98%, 70%);
+  --chart-5: hsl(262, 71%, 77%);
+  --alert: hsl(12, 70%, 60%);
+  --cream: hsl(52, 100%, 81%);
+  --charcoal: hsl(204, 23%, 23%);
+  --anonymous: hsl(204, 8%, 65%);
+  --font-sans: Inter, system-ui, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 1rem;
+}
+
+.dark {
+  --background: hsl(204, 23%, 23%);
+  --foreground: hsl(0, 0%, 100%);
+  --card: hsl(204, 23%, 18%);
+  --card-foreground: hsl(0, 0%, 100%);
+  --popover: hsl(204, 23%, 18%);
+  --popover-foreground: hsl(0, 0%, 100%);
+  --primary: hsl(253, 67%, 66%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(165, 100%, 36%);
+  --secondary-foreground: hsl(0, 0%, 100%);
+  --muted: hsl(204, 23%, 13%);
+  --muted-foreground: hsl(204, 8%, 65%);
+  --accent: hsl(204, 23%, 13%);
+  --accent-foreground: hsl(0, 0%, 100%);
+  --destructive: hsl(12, 70%, 60%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(204, 23%, 13%);
+  --input: hsl(204, 23%, 13%);
+  --ring: hsl(253, 67%, 66%);
+  --alert: hsl(12, 70%, 60%);
+  --cream: hsl(204, 23%, 13%);
+  --charcoal: hsl(0, 0%, 100%);
+  --anonymous: hsl(204, 8%, 65%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+    font-family: var(--font-sans);
+  }
+}
+
+@layer utilities {
+  .text-primary-600 {
+    color: var(--primary);
+  }
+  
+  .text-secondary-600 {
+    color: var(--secondary);
+  }
+  
+  .text-alert-600 {
+    color: var(--alert);
+  }
+  
+  .text-charcoal {
+    color: var(--charcoal);
+  }
+  
+  .text-anonymous {
+    color: var(--anonymous);
+  }
+  
+  .bg-cream {
+    background-color: var(--cream);
+  }
+  
+  .bg-charcoal {
+    background-color: var(--charcoal);
+  }
+  
+  .bg-anonymous {
+    background-color: var(--anonymous);
+  }
+}
