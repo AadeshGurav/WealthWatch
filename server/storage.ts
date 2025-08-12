@@ -1,7 +1,11 @@
-import { type Category, type InsertCategory, type Expense, type InsertExpense, type ExpenseWithCategory, type CategoryWithTotal, type Budget, type InsertBudget } from "@shared/schema";
+import { type Category, type InsertCategory, type Expense, type InsertExpense, type ExpenseWithCategory, type CategoryWithTotal, type Budget, type InsertBudget, type User, type UpsertUser } from "@shared/schema";
 import { randomUUID } from "crypto";
 
 export interface IStorage {
+  // User operations (required for Replit Auth)
+  getUser(id: string): Promise<User | undefined>;
+  upsertUser(user: UpsertUser): Promise<User>;
+  
   // Categories
   getCategories(): Promise<Category[]>;
   getCategoryById(id: string): Promise<Category | undefined>;
@@ -32,11 +36,13 @@ export class MemStorage implements IStorage {
   private categories: Map<string, Category>;
   private expenses: Map<string, Expense>;
   private budgets: Map<string, Budget>;
+  private users: Map<string, User>;
 
   constructor() {
     this.categories = new Map();
     this.expenses = new Map();
     this.budgets = new Map();
+    this.users = new Map();
     this.initializeDefaultCategories();
   }
 
@@ -53,8 +59,32 @@ export class MemStorage implements IStorage {
 
     defaultCategories.forEach((category) => {
       const id = randomUUID();
-      this.categories.set(id, { ...category, id });
+      this.categories.set(id, { 
+        ...category, 
+        id,
+        isCustom: category.isCustom || false
+      });
     });
+  }
+
+  // User operations (required for Replit Auth)
+  async getUser(id: string): Promise<User | undefined> {
+    return this.users.get(id);
+  }
+
+  async upsertUser(userData: UpsertUser): Promise<User> {
+    const existingUser = this.users.get(userData.id!);
+    const user: User = {
+      id: userData.id!,
+      email: userData.email || null,
+      firstName: userData.firstName || null,
+      lastName: userData.lastName || null,
+      profileImageUrl: userData.profileImageUrl || null,
+      createdAt: existingUser?.createdAt || new Date(),
+      updatedAt: new Date(),
+    };
+    this.users.set(userData.id!, user);
+    return user;
   }
 
   async getCategories(): Promise<Category[]> {
@@ -106,9 +136,13 @@ export class MemStorage implements IStorage {
   async createExpense(insertExpense: InsertExpense): Promise<Expense> {
     const id = randomUUID();
     const expense: Expense = {
-      ...insertExpense,
       id,
+      amount: insertExpense.amount,
+      description: insertExpense.description,
+      categoryId: insertExpense.categoryId || null,
       date: insertExpense.date ? new Date(insertExpense.date) : new Date(),
+      isPrivate: insertExpense.isPrivate || false,
+      source: insertExpense.source || "manual",
       isConfirmed: insertExpense.isConfirmed ?? true
     };
     this.expenses.set(id, expense);
@@ -157,7 +191,7 @@ export class MemStorage implements IStorage {
     });
 
     const result: CategoryWithTotal[] = [];
-    for (const [categoryId, total] of categoryTotals.entries()) {
+    for (const [categoryId, total] of Array.from(categoryTotals.entries())) {
       const category = this.categories.get(categoryId);
       if (category) {
         result.push({
@@ -184,7 +218,12 @@ export class MemStorage implements IStorage {
 
   async createBudget(insertBudget: InsertBudget): Promise<Budget> {
     const id = randomUUID();
-    const budget: Budget = { ...insertBudget, id };
+    const budget: Budget = { 
+      id,
+      categoryId: insertBudget.categoryId || null,
+      amount: insertBudget.amount,
+      period: insertBudget.period || "monthly"
+    };
     this.budgets.set(id, budget);
     return budget;
   }
