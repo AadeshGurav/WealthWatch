@@ -67,56 +67,56 @@
 /* Dark Mode - Science-backed calming dark colors */
 .dark {
   /* Deep blue-gray background - less harsh than pure black */
-  --background: hsl(215, 25%, 12%);
+  --background: hsl(218, 23%, 11%);
   /* Soft warm white - easier on eyes than pure white */
-  --foreground: hsl(45, 15%, 92%);
+  --foreground: hsl(213, 31%, 91%);
   
   /* Dark cards with subtle blue undertone */
-  --card: hsl(215, 20%, 16%);
-  --card-foreground: hsl(45, 15%, 92%);
+  --card: hsl(217, 19%, 15%);
+  --card-foreground: hsl(213, 31%, 91%);
   
-  --popover: hsl(215, 20%, 16%);
-  --popover-foreground: hsl(45, 15%, 92%);
+  --popover: hsl(217, 19%, 15%);
+  --popover-foreground: hsl(213, 31%, 91%);
   
   /* Bright calm blue - maintains calming effect in dark mode */
-  --primary: hsl(210, 50%, 60%);
-  --primary-foreground: hsl(215, 25%, 12%);
+  --primary: hsl(210, 60%, 65%);
+  --primary-foreground: hsl(218, 23%, 11%);
   
   /* Muted sage green - maintains restorative quality */
-  --secondary: hsl(145, 25%, 50%);
-  --secondary-foreground: hsl(215, 25%, 12%);
+  --secondary: hsl(145, 30%, 55%);
+  --secondary-foreground: hsl(218, 23%, 11%);
   
   /* Dark neutrals with blue undertones */
-  --muted: hsl(215, 20%, 20%);
-  --muted-foreground: hsl(215, 15%, 65%);
+  --muted: hsl(217, 16%, 22%);
+  --muted-foreground: hsl(215, 20%, 65%);
   
-  --accent: hsl(215, 20%, 22%);
-  --accent-foreground: hsl(45, 15%, 92%);
+  --accent: hsl(217, 16%, 25%);
+  --accent-foreground: hsl(213, 31%, 91%);
   
   /* Soft coral - less aggressive in dark mode */
-  --destructive: hsl(350, 45%, 55%);
-  --destructive-foreground: hsl(0, 0%, 100%);
+  --destructive: hsl(0, 62%, 60%);
+  --destructive-foreground: hsl(213, 31%, 91%);
   
-  --border: hsl(215, 20%, 24%);
-  --input: hsl(215, 20%, 20%);
-  --ring: hsl(210, 50%, 60%);
+  --border: hsl(217, 16%, 22%);
+  --input: hsl(217, 16%, 22%);
+  --ring: hsl(210, 60%, 65%);
   
   /* Dark mode chart colors - maintain visual hierarchy */
-  --chart-1: hsl(210, 50%, 65%);  /* Bright calm blue */
-  --chart-2: hsl(145, 30%, 55%);  /* Vibrant sage */
-  --chart-3: hsl(25, 40%, 60%);   /* Warm earth */
-  --chart-4: hsl(200, 35%, 55%);  /* Bright teal */
-  --chart-5: hsl(280, 25%, 60%);  /* Soft lavender */
+  --chart-1: hsl(210, 60%, 70%);  /* Bright calm blue */
+  --chart-2: hsl(145, 35%, 60%);  /* Vibrant sage */
+  --chart-3: hsl(25, 45%, 65%);   /* Warm earth */
+  --chart-4: hsl(200, 40%, 60%);  /* Bright teal */
+  --chart-5: hsl(280, 30%, 65%);  /* Soft lavender */
   
-  --success: hsl(145, 35%, 55%);
-  --warning: hsl(40, 70%, 65%);
-  --info: hsl(210, 50%, 65%);
-  --neutral: hsl(215, 15%, 60%);
+  --success: hsl(145, 40%, 60%);
+  --warning: hsl(40, 80%, 70%);
+  --info: hsl(210, 60%, 70%);
+  --neutral: hsl(215, 20%, 65%);
   
   /* Semantic colors for dark mode */
-  --sage: hsl(215, 25%, 12%);
-  --ocean: hsl(45, 15%, 92%);
-  --earth: hsl(25, 30%, 25%);
+  --sage: hsl(218, 23%, 11%);
+  --ocean: hsl(213, 31%, 91%);
+  --earth: hsl(25, 35%, 30%);
 }
 
 @layer base {

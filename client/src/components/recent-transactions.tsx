@@ -29,18 +29,18 @@ export default function RecentTransactions() {
     return (
       <div className="px-4 mb-20">
         <div className="flex items-center justify-between mb-4">
-          <h3 className="text-lg font-semibold text-charcoal">Recent Transactions</h3>
+          <h3 className="text-lg font-semibold text-foreground">Recent Transactions</h3>
         </div>
         <div className="space-y-3">
           {[...Array(3)].map((_, i) => (
-            <div key={i} className="bg-white rounded-2xl p-4 animate-pulse">
+            <div key={i} className="bg-card rounded-2xl p-4 animate-pulse theme-transition">
               <div className="flex items-center space-x-3">
-                <div className="w-12 h-12 bg-gray-200 rounded-2xl"></div>
+                <div className="w-12 h-12 bg-muted rounded-2xl"></div>
                 <div className="flex-1 space-y-2">
-                  <div className="h-4 bg-gray-200 rounded w-3/4"></div>
-                  <div className="h-3 bg-gray-200 rounded w-1/2"></div>
+                  <div className="h-4 bg-muted rounded w-3/4"></div>
+                  <div className="h-3 bg-muted rounded w-1/2"></div>
                 </div>
-                <div className="h-4 bg-gray-200 rounded w-16"></div>
+                <div className="h-4 bg-muted rounded w-16"></div>
               </div>
             </div>
           ))}
@@ -53,15 +53,15 @@ export default function RecentTransactions() {
     return (
       <div className="px-4 mb-20">
         <div className="flex items-center justify-between mb-4">
-          <h3 className="text-lg font-semibold text-charcoal">Recent Transactions</h3>
+          <h3 className="text-lg font-semibold text-foreground">Recent Transactions</h3>
         </div>
-        <Card className="rounded-2xl border-gray-100">
+        <Card className="rounded-2xl border border-border theme-transition">
           <CardContent className="p-8 text-center">
-            <div className="w-16 h-16 bg-gray-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
-              <i className="fas fa-receipt text-gray-400 text-xl"></i>
+            <div className="w-16 h-16 bg-muted rounded-2xl flex items-center justify-center mx-auto mb-4">
+              <i className="fas fa-receipt text-muted-foreground text-xl"></i>
             </div>
-            <h3 className="text-lg font-semibold text-charcoal mb-2">No transactions yet</h3>
-            <p className="text-gray-500 mb-4">Start tracking your expenses to see them here</p>
+            <h3 className="text-lg font-semibold text-foreground mb-2">No transactions yet</h3>
+            <p className="text-muted-foreground mb-4">Start tracking your expenses to see them here</p>
             <Button className="rounded-xl">Add Your First Expense</Button>
           </CardContent>
         </Card>
